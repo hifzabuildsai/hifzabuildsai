@@ -196,16 +196,34 @@ I like turning technical concepts into working implementations, reproducible exp
 ## 🏆 GitHub Achievements
 
 <div align="center">
-  <a href="https://github.com/hifzabuildsai?tab=achievements">
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="76" alt="GitHub Pair Extraordinaire achievement" />
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="GitHub Quickdraw achievement" />
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="76" alt="GitHub Pull Shark achievement" />
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="76" alt="GitHub YOLO achievement" />
-  </a>
-  <br />
-  <sub>Pair Extraordinaire · Quickdraw · Pull Shark · YOLO</sub>
-  <br />
-  <sub><a href="https://github.com/hifzabuildsai?tab=achievements">View awarded achievements on GitHub</a></sub>
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="88" alt="Official GitHub Pair Extraordinaire achievement badge" />
+      <br /><strong>Pair Extraordinaire</strong>
+      <br /><sub>Co-authored commits in merged pull requests</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="88" alt="Official GitHub Quickdraw achievement badge" />
+      <br /><strong>Quickdraw</strong>
+      <br /><sub>Closed an issue or pull request within five minutes</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="88" alt="Official GitHub Pull Shark achievement badge" />
+      <br /><strong>Pull Shark</strong>
+      <br /><sub>Got pull requests merged</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="88" alt="Official GitHub YOLO achievement badge" />
+      <br /><strong>YOLO</strong>
+      <br /><sub>Merged a pull request without a code review</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Four achievements awarded by GitHub · <a href="https://github.com/hifzabuildsai?tab=achievements">View all achievements</a></sub>
+
 </div>
 
 ---
