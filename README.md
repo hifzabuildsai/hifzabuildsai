@@ -11,10 +11,26 @@
   <p>MCP integrations · Agent reliability · Multi-agent applications · Full-stack AI products</p>
   <p>Karachi, Pakistan · UTC+5 · Open to international remote opportunities</p>
 
-  <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/HifBuildAIAgent"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/hifzabuildsai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <table>
+    <tr>
+      <td align="center" width="90">
+        <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/linkedin/default.svg" width="34" height="34" alt="LinkedIn official brand logo" /></a>
+        <br /><sub>LinkedIn</sub>
+      </td>
+      <td align="center" width="90">
+        <a href="https://x.com/HifBuildAIAgent"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/x/default.svg" width="34" height="34" alt="X official brand logo" /></a>
+        <br /><sub>X</sub>
+      </td>
+      <td align="center" width="90">
+        <a href="mailto:hifza.she.codes@gmail.com"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/gmail/default.svg" width="34" height="34" alt="Gmail official brand logo" /></a>
+        <br /><sub>Email</sub>
+      </td>
+      <td align="center" width="90">
+        <a href="https://github.com/hifzabuildsai"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/default.svg" width="34" height="34" alt="GitHub official brand logo" /></a>
+        <br /><sub>GitHub</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
