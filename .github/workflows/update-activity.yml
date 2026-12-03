@@ -1,0 +1,32 @@
+name: Update profile activity
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Update recent GitHub activity
+        uses: ggofri/github-activity-updater@v1.1.0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: hifzabuildsai
+          max-events: 6
+          readme-path: README.md

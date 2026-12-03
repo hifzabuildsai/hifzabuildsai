@@ -1,21 +1,40 @@
 <div align="center">
-  <img src="assets/profile-hero.png" alt="Abstract AI engineering workflow connecting agents, tools, verification and systems of record" width="100%" />
+  <img src="assets/profile-hero.svg" alt="Abstract AI engineering workflow connecting agents, tools, verification and systems of record" width="100%" />
+
+  <br />
+
   <a href="https://github.com/hifzabuildsai">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1100&color=2DD4BF&center=true&vCenter=true&width=760&height=65&lines=AI+Engineer;MCP+Product+Engineer;Agentic+Systems+Builder;Founder+%40+Fourgate;Open-Source+Contributor" alt="AI Engineer · MCP Product Engineer · Agentic Systems Builder · Founder at Fourgate · Open-Source Contributor" />
-  </a>  <p><strong>I build AI-native products and agent systems where intelligent reasoning meets deterministic engineering.</strong></p>
+  </a>
+
+  <p><strong>I build AI-native products and agent systems where intelligent reasoning meets deterministic engineering.</strong></p>
   <p>MCP integrations · Agent reliability · Multi-agent applications · Full-stack AI products</p>
-  <p>Karachi, Pakistan · UTC+5 · Open to international remote opportunities</p>  <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/HifBuildAIAgent"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/hifzabuildsai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>📈 Impact at a Glance
+  <p>Karachi, Pakistan · UTC+5 · Open to international remote opportunities</p>
+
+  <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/HifBuildAIAgent"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/hifzabuildsai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+---
+
+## 📈 Impact at a Glance
+
 <div align="center">
   <a href="https://github.com/search?q=author%3Ahifzabuildsai+type%3Apr+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Ahifzabuildsai%2Btype%253Apr%2Bis%253Amerged&query=%24.total_count&label=MERGED%20PRs&color=16a34a&style=for-the-badge&labelColor=0b1220" alt="Merged pull requests" /></a>
+  <a href="https://github.com/search?q=author%3Ahifzabuildsai+type%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Ahifzabuildsai%2Btype%253Apr&query=%24.total_count&label=TOTAL%20PRs&color=7c3aed&style=for-the-badge&labelColor=0b1220" alt="Total pull requests" /></a>
   <a href="https://github.com/search?q=author%3Ahifzabuildsai+type%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Ahifzabuildsai%2Btype%253Apr%2Bis%253Aopen&query=%24.total_count&label=OPEN%20PRs&color=f59e0b&style=for-the-badge&labelColor=0b1220" alt="Open pull requests" /></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhifzabuildsai&query=%24.public_repos&label=PUBLIC%20REPOS&color=0d9488&style=for-the-badge&labelColor=0b1220" alt="Public repositories" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhifzabuildsai&query=%24.followers&label=FOLLOWERS&color=7c3aed&style=for-the-badge&labelColor=0b1220" alt="GitHub followers" />
-</div><sub><i>Live values are fetched from GitHub's public API through Shields.io. They can be temporarily unavailable if an upstream API is rate-limited.</i></sub>
-🧭 What I Build
+</div>
+
+<sub><i>Live values are fetched from GitHub's public API through Shields.io. They can be temporarily unavailable if an upstream API is rate-limited.</i></sub>
+
+---
+
+## 🧭 What I Build
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -37,16 +56,26 @@
       End-to-end AI applications with working interfaces, backend workflows, persistence, validation, and failure handling.
     </td>
   </tr>
-</table>🌐 Upstream Open-Source Contributions
+</table>
+
+---
+
+## 🌐 Upstream Open-Source Contributions
+
 I contribute focused fixes and documentation to projects I do not own. The table separates merged work from proposals that are still open.
-Project	Contribution	Status
-REA	Disclose missing PDB symbol coverage	<img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" />
-REA	Add a Roman Urdu README edition	<img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" />
-MCP-Use	Distinguish network failures from invalid CLI arguments	<img src="https://img.shields.io/badge/OPEN%20PR-f59e0b?style=flat-square" alt="Open pull request" />
 
+| Project | Contribution | Status |
+|---|---|---|
+| [REA](https://github.com/morluto/rea) | [Disclose missing PDB symbol coverage](https://github.com/morluto/rea/pull/2275) | <img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" /> |
+| [REA](https://github.com/morluto/rea) | [Add a Roman Urdu README edition](https://github.com/morluto/rea/pull/6499) | <img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" /> |
+| [MCP-Use](https://github.com/mcp-use/mcp-use) | [Distinguish network failures from invalid CLI arguments](https://github.com/mcp-use/mcp-use/pull/2916) | <img src="https://img.shields.io/badge/OPEN%20PR-f59e0b?style=flat-square" alt="Open pull request" /> |
 
-🧪 Project Ecosystem
-MCP & Agent Reliability
+---
+
+## 🧪 Project Ecosystem
+
+### MCP & Agent Reliability
+
 <table>
   <tr>
     <td width="34%" valign="top">
@@ -69,7 +98,10 @@ MCP & Agent Reliability
       A local-first interactive studio for MCP schema snapshots and diffs, contract scenarios, silent-failure simulation, independent read-back, test history, and JSON reports. Its current tested scenarios use a bundled synthetic MCP server; MCP Apps support is not implemented.
     </td>
   </tr>
-</table>Agentic AI Applications
+</table>
+
+### Agentic AI Applications
+
 <table>
   <tr>
     <td width="34%" valign="top">
@@ -81,7 +113,10 @@ MCP & Agent Reliability
       <a href="https://tripzy-liard.vercel.app/">Live demo</a> · <a href="https://github.com/hifzabuildsai/Tripzy/blob/main/docs/portfolio-story.md">Engineering case study</a>
     </td>
   </tr>
-</table>Community Products
+</table>
+
+### Community Products
+
 <table>
   <tr>
     <td width="34%" valign="top">
@@ -93,7 +128,10 @@ MCP & Agent Reliability
       <a href="https://eidnamaztime.live">Live platform</a>
     </td>
   </tr>
-</table>Mobile & Experimental Engineering
+</table>
+
+### Mobile & Experimental Engineering
+
 <table>
   <tr>
     <td width="34%" valign="top">
@@ -104,31 +142,55 @@ MCP & Agent Reliability
       An Android repetition-counter app exploring on-device voice processing and local-first session history. Voice recognition accuracy and physical-device acceptance remain under testing.
     </td>
   </tr>
-</table>🛠️ Tech Stack
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
 <div align="center">
   <h4>AI, Agents &amp; Protocols</h4>
   <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
   <img src="https://img.shields.io/badge/Model_Context_Protocol-0D9488?style=for-the-badge&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Python_MCP_SDK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python MCP SDK" />  <h4>Languages</h4>
+  <img src="https://img.shields.io/badge/Python_MCP_SDK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python MCP SDK" />
+
+  <h4>Languages</h4>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />  <h4>Frontend &amp; Backend</h4>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+  <h4>Frontend &amp; Backend</h4>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />  <h4>Data &amp; Engineering</h4>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+
+  <h4>Data &amp; Engineering</h4>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>🎓 Teaching & Community
-Teaching Assistant · GIAIC — teaching practical sessions on Python, MCP, and the OpenAI Agents SDK, including live sessions with 1,500+ students.
+</div>
+
+---
+
+## 🎓 Teaching & Community
+
+**Teaching Assistant · GIAIC** — teaching practical sessions on Python, MCP, and the OpenAI Agents SDK, including live sessions with 1,500+ students.
 
 I like turning technical concepts into working implementations, reproducible experiments, and clear engineering explanations.
-Achievements
-GitHub-awarded achievements are shown on my official achievements page. I link to the live source rather than duplicating badges or displaying unverified achievement artwork here.
-📊 GitHub Analytics
+
+---
+
+## [Achievements](https://github.com/hifzabuildsai?tab=achievements)
+
+GitHub-awarded achievements are shown on my [official achievements page](https://github.com/hifzabuildsai?tab=achievements). I link to the live source rather than duplicating badges or displaying unverified achievement artwork here.
+
+---
+
+## 📊 GitHub Analytics
+
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=hifzabuildsai&bg_color=0b1220&color=cbd5e1&line=14b8a6&point=8b5cf6&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub contribution activity graph" />
   <br /><br />
@@ -137,17 +199,33 @@ GitHub-awarded achievements are shown on my official achievements page. I link t
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hifzabuildsai&theme=github_dark" width="96%" alt="GitHub profile summary" />
   <br /><br />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hifzabuildsai&layout=compact&langs_count=8&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
-</div>⚡ Recent Activity
+</div>
+
+---
+
+## ⚡ Recent Activity
+
 <!--START_SECTION:activity-->
-<!--END_SECTION:activity-->🐍 Contribution Snake
+<!--END_SECTION:activity-->
+
+---
+
+## 🐍 Contribution Snake
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake.svg" />
     <img alt="Animated snake moving through the GitHub contribution grid" src="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>🤝 Let's Build Something
+</div>
+
+---
+
+## 🤝 Let's Build Something
+
 I'm open to international remote AI engineering opportunities, MCP and agentic AI roles, upstream open-source collaboration, and technical conversations about reliable AI systems.
+
 <div align="center">
   <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
