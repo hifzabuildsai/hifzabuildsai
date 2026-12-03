@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile visuals
 
 on:
   push:
@@ -10,10 +10,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3.5.0
@@ -23,7 +27,94 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish generated SVGs to the output branch
+      - name: Generate contribution graph and language chart
+        uses: actions/github-script@v7
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          script: |
+            const fs = require('fs');
+            const username = 'hifzabuildsai';
+            const query = `query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { contributionCount date color } }
+                  }
+                }
+              }
+            }`;
+            const result = await github.graphql(query, { login: username });
+            const calendar = result.user.contributionsCollection.contributionCalendar;
+            const days = calendar.weeks.flatMap(w => w.contributionDays);
+            const cell = 11, gap = 3, left = 48, top = 34;
+            const width = left + 53 * (cell + gap) + 12;
+            const height = top + 7 * (cell + gap) + 34;
+            const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+            let squares = '';
+            days.forEach((d, i) => {
+              const x = left + Math.floor(i / 7) * (cell + gap);
+              const y = top + (i % 7) * (cell + gap);
+              squares += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2" fill="${d.color}" opacity=".95"><title>${esc(d.date)}: ${d.contributionCount} contributions</title></rect>`;
+            });
+            const months = [];
+            calendar.weeks.forEach((w, i) => {
+              const d = w.contributionDays[0];
+              if (d && d.date.slice(8,10) <= '07') months.push({x:left+i*(cell+gap),label:new Date(d.date+'T00:00:00Z').toLocaleString('en',{month:'short',timeZone:'UTC'})});
+            });
+            let monthLabels = '';
+            months.forEach(m => monthLabels += `<text x="${m.x}" y="20" fill="#94a3b8" font-size="10">${m.label}</text>`);
+            const graph = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
+              <rect width="100%" height="100%" rx="12" fill="#0b1220"/>
+              <text x="18" y="20" fill="#e2e8f0" font-size="12" font-weight="600">Contribution Activity · ${calendar.totalContributions} contributions in the last year</text>
+              ${monthLabels}${squares}
+              <text x="18" y="${height-9}" fill="#94a3b8" font-size="10">Less</text>
+              <rect x="48" y="${height-19}" width="11" height="11" rx="2" fill="#161b22"/>
+              <rect x="64" y="${height-19}" width="11" height="11" rx="2" fill="#0e4429"/>
+              <rect x="80" y="${height-19}" width="11" height="11" rx="2" fill="#006d32"/>
+              <rect x="96" y="${height-19}" width="11" height="11" rx="2" fill="#26a641"/>
+              <rect x="112" y="${height-19}" width="11" height="11" rx="2" fill="#39d353"/>
+              <text x="132" y="${height-9}" fill="#94a3b8" font-size="10">More</text>
+            </svg>`;
+            fs.mkdirSync('dist', { recursive: true });
+            fs.writeFileSync('dist/contribution-graph.svg', graph);
+
+            const repos = await github.paginate(github.rest.repos.listForUser, { username, per_page: 100 });
+            const totals = {};
+            for (const repo of repos.filter(r => !r.fork && !r.archived)) {
+              try {
+                const langs = await github.rest.repos.listLanguages({ owner: username, repo: repo.name });
+                for (const [name, bytes] of Object.entries(langs.data)) totals[name] = (totals[name] || 0) + bytes;
+              } catch (e) {
+                core.warning(`Could not read languages for ${repo.name}: ${e.message}`);
+              }
+            }
+            const entries = Object.entries(totals).sort((a,b) => b[1]-a[1]).slice(0,8);
+            const total = entries.reduce((s,e) => s+e[1],0) || 1;
+            const colors = {Python:'#3572A5',TypeScript:'#3178c6',JavaScript:'#f1e05a',HTML:'#e34c26',CSS:'#563d7c',JupyterNotebook:'#DA5B0B',Shell:'#89e051',Java:'#b07219',Kotlin:'#A97BFF',Go:'#00ADD8',Rust:'#dea584',Dart:'#00B4AB'};
+            const barW = 820, barX = 20, barY = 68, barH = 14;
+            let x = barX, bars = '', labels = '';
+            entries.forEach(([name,bytes]) => {
+              const w = barW * bytes / total;
+              bars += `<rect x="${x}" y="${barY}" width="${Math.max(1,w)}" height="${barH}" fill="${colors[name] || '#64748b'}"/>`;
+              x += w;
+            });
+            entries.forEach(([name,bytes],i) => {
+              const col = colors[name] || '#64748b';
+              const xx = 24 + (i%4)*210, yy = 116 + Math.floor(i/4)*58;
+              labels += `<circle cx="${xx}" cy="${yy+6}" r="5" fill="${col}"/><text x="${xx+13}" y="${yy+10}" fill="#e2e8f0" font-size="13">${esc(name)}</text><text x="${xx+13}" y="${yy+27}" fill="#94a3b8" font-size="10">${(bytes/total*100).toFixed(1)}%</text>`;
+            });
+            const langsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="235" viewBox="0 0 860 235">
+              <rect width="100%" height="100%" rx="12" fill="#0b1220"/>
+              <text x="20" y="30" fill="#e2e8f0" font-size="16" font-weight="600">Most Used Languages</text>
+              <text x="20" y="49" fill="#94a3b8" font-size="10">Aggregated from GitHub language bytes across non-fork, non-archived public repositories</text>
+              <clipPath id="bar"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="6"/></clipPath>
+              <g clip-path="url(#bar)">${bars}</g>${labels}
+            </svg>`;
+            fs.writeFileSync('dist/top-languages.svg', langsSvg);
+
+      - name: Publish generated profile visuals
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output

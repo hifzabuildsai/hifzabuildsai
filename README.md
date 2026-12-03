@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="Abstract AI engineering workflow connecting agents, tools, verification and systems of record" width="100%" />
+  <img src="assets/profile-hero.jpg" alt="Hifza Zafar — AI Engineer, MCP Product Engineer and Founder of Fourgate" width="100%" />
 
   <br />
 
@@ -151,28 +151,15 @@ I contribute focused fixes and documentation to projects I do not own. The table
 <div align="center">
   <h4>AI, Agents &amp; Protocols</h4>
   <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-0D9488?style=for-the-badge&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-MCP-0D9488?style=for-the-badge" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Python_MCP_SDK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python MCP SDK" />
 
-  <h4>Languages</h4>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-
-  <h4>Frontend &amp; Backend</h4>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-
-  <h4>Data &amp; Engineering</h4>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <h4>Languages, Frameworks &amp; Tools</h4>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,sqlite,supabase,docker,git,github,vscode&theme=dark&perline=7" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, SQLite, Supabase, Docker, Git, GitHub and VS Code" />
+  </a>
+  <p><sub>Core stack logos are served as one consolidated image to avoid a row of independently failing badge requests.</sub></p>
 </div>
-
 ---
 
 ## 🎓 Teaching & Community
@@ -183,22 +170,22 @@ I like turning technical concepts into working implementations, reproducible exp
 
 ---
 
-## [Achievements](https://github.com/hifzabuildsai?tab=achievements)
+## 🏆 GitHub Achievements
 
-GitHub-awarded achievements are shown on my [official achievements page](https://github.com/hifzabuildsai?tab=achievements). I link to the live source rather than duplicating badges or displaying unverified achievement artwork here.
+GitHub displays awarded achievement badges in the native profile sidebar. View my [official GitHub achievements](https://github.com/hifzabuildsai?tab=achievements). GitHub does not provide an official public Markdown image endpoint for embedding those exact badges inside a README, so this section links to the authentic badges instead of substituting third-party trophies.
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hifzabuildsai&bg_color=0b1220&color=cbd5e1&line=14b8a6&point=8b5cf6&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/contribution-graph.svg" width="98%" alt="GitHub contribution activity graph generated from GitHub contribution data" />
   <br /><br />
   <img src="https://streak-stats.demolab.com?user=hifzabuildsai&theme=dark&hide_border=true&background=0b1220&ring=14b8a6&fire=f59e0b&currStreakLabel=2dd4bf" width="72%" alt="GitHub contribution streak" />
   <br /><br />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hifzabuildsai&theme=github_dark" width="96%" alt="GitHub profile summary" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hifzabuildsai&layout=compact&langs_count=8&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
+  <img src="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/top-languages.svg" width="72%" alt="Most used programming languages across public repositories" />
 </div>
 
 ---
