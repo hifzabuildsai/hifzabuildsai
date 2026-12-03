@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-hero.jpg" alt="Hifza Zafar — AI Engineer, MCP Product Engineer and Founder of Fourgate" width="100%" />
+  <img src="assets/profile-hero.svg" alt="Hifza Zafar — AI Engineer, MCP Product Engineer and Founder of Fourgate" width="100%" />
 
   <br />
 
