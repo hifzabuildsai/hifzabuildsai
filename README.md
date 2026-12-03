@@ -154,14 +154,14 @@ I contribute focused fixes and documentation to projects I do not own. The table
 
 <table>
   <tr>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/claude.svg" height="42" alt="Claude brand logo" /><br /><sub>Claude</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/claude-code.svg" height="42" alt="Claude Code brand logo" /><br /><sub>Claude Code</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/codex.svg" height="42" alt="OpenAI Codex brand logo" /><br /><sub>Codex</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/openai.svg" height="42" alt="OpenAI ChatGPT brand logo" /><br /><sub>ChatGPT</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/cursor.svg" height="42" alt="Cursor brand logo" /><br /><sub>Cursor</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/antigravity.svg" height="42" alt="Google Antigravity brand logo" /><br /><sub>Antigravity</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/grok.svg" height="42" alt="Grok brand logo" /><br /><sub>Grok</sub></td>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/grok.svg" height="42" alt="Grok logo used for GrokBot" /><br /><sub>GrokBot</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/claude-color.png" width="42" height="42" alt="Claude logo" /><br /><sub>Claude</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/claudecode-color.png" width="42" height="42" alt="Claude Code logo" /><br /><sub>Claude Code</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/codex-color.png" width="42" height="42" alt="OpenAI Codex logo" /><br /><sub>Codex</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/openai.png" width="42" height="42" alt="OpenAI logo" /><br /><sub>ChatGPT</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/cursor.png" width="42" height="42" alt="Cursor logo" /><br /><sub>Cursor</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/antigravity-color.png" width="42" height="42" alt="Google Antigravity logo" /><br /><sub>Antigravity</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/grok.png" width="42" height="42" alt="Grok logo" /><br /><sub>Grok</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/grokbot.png" width="42" height="42" alt="Grok Bot application logo" /><br /><sub>GrokBot</sub></td>
   </tr>
 </table>
 
@@ -169,9 +169,9 @@ I contribute focused fixes and documentation to projects I do not own. The table
 
 <table>
   <tr>
-    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/openai.svg" height="42" alt="OpenAI logo for Agents SDK" /><br /><sub>OpenAI Agents SDK</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/0D9488" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" height="42" alt="Python logo for Python MCP SDK" /><br /><sub>Python MCP SDK</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/openai.png" width="42" height="42" alt="OpenAI logo used for OpenAI Agents SDK" /><br /><sub>OpenAI Agents SDK</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/modelcontextprotocol.png" width="42" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/python.png" width="42" height="42" alt="Python logo" /><br /><sub>Python MCP SDK</sub></td>
   </tr>
 </table>
 
