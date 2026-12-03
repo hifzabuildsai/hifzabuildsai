@@ -154,14 +154,14 @@ I contribute focused fixes and documentation to projects I do not own. The table
 
 <table>
   <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/claude/D97757" height="42" alt="Claude logo" /><br /><sub>Claude</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/claudecode/D97757" height="42" alt="Claude Code logo" /><br /><sub>Claude Code</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/codex/FFFFFF" height="42" alt="OpenAI Codex logo" /><br /><sub>Codex</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/openai/FFFFFF" height="42" alt="OpenAI logo" /><br /><sub>ChatGPT</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" height="42" alt="Cursor logo" /><br /><sub>Cursor</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/antigravity/4285F4" height="42" alt="Google Antigravity logo" /><br /><sub>Antigravity</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/grok/FFFFFF" height="42" alt="Grok logo" /><br /><sub>Grok</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/grok/FFFFFF" height="42" alt="Grok logo used by GrokBot" /><br /><sub>GrokBot</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg" height="42" alt="Claude brand logo" /><br /><sub>Claude</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-code.svg" height="42" alt="Claude Code brand logo" /><br /><sub>Claude Code</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/codex.svg" height="42" alt="OpenAI Codex brand logo" /><br /><sub>Codex</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" height="42" alt="OpenAI ChatGPT brand logo" /><br /><sub>ChatGPT</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" height="42" alt="Cursor brand logo" /><br /><sub>Cursor</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/antigravity.svg" height="42" alt="Google Antigravity brand logo" /><br /><sub>Antigravity</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/grok.svg" height="42" alt="Grok brand logo" /><br /><sub>Grok</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/grok.svg" height="42" alt="Grok logo used for GrokBot" /><br /><sub>GrokBot</sub></td>
   </tr>
 </table>
 
@@ -169,9 +169,9 @@ I contribute focused fixes and documentation to projects I do not own. The table
 
 <table>
   <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/openai/FFFFFF" height="42" alt="OpenAI logo" /><br /><sub>OpenAI Agents SDK</sub></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" height="42" alt="OpenAI logo for Agents SDK" /><br /><sub>OpenAI Agents SDK</sub></td>
     <td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/0D9488" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" height="42" alt="Python logo" /><br /><sub>Python MCP SDK</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" height="42" alt="Python logo for Python MCP SDK" /><br /><sub>Python MCP SDK</sub></td>
   </tr>
 </table>
 
