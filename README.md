@@ -195,7 +195,18 @@ I like turning technical concepts into working implementations, reproducible exp
 
 ## 🏆 GitHub Achievements
 
-GitHub displays awarded achievement badges in the native profile sidebar. View my [official GitHub achievements](https://github.com/hifzabuildsai?tab=achievements). GitHub does not provide an official public Markdown image endpoint for embedding those exact badges inside a README, so this section links to the authentic badges instead of substituting third-party trophies.
+<div align="center">
+  <a href="https://github.com/hifzabuildsai?tab=achievements">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="76" alt="GitHub Pair Extraordinaire achievement" />
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="GitHub Quickdraw achievement" />
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="76" alt="GitHub Pull Shark achievement" />
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="76" alt="GitHub YOLO achievement" />
+  </a>
+  <br />
+  <sub>Pair Extraordinaire · Quickdraw · Pull Shark · YOLO</sub>
+  <br />
+  <sub><a href="https://github.com/hifzabuildsai?tab=achievements">View awarded achievements on GitHub</a></sub>
+</div>
 
 ---
 
