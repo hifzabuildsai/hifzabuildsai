@@ -126,11 +126,9 @@ MCP & Agent Reliability
 Teaching Assistant · GIAIC — teaching practical sessions on Python, MCP, and the OpenAI Agents SDK, including live sessions with 1,500+ students.
 
 I like turning technical concepts into working implementations, reproducible experiments, and clear engineering explanations.
-🏅 GitHub Achievements
-<div align="center">
-  <a href="https://github.com/hifzabuildsai?tab=achievements"><img src="https://img.shields.io/badge/VIEW_OFFICIAL_GITHUB_ACHIEVEMENTS-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="View official GitHub achievements" /></a>
-  <p><sub>Open the native achievements page to see badges awarded by GitHub. This README does not display unverified achievement artwork.</sub></p>
-</div>📊 GitHub Analytics
+Achievements
+GitHub-awarded achievements are shown on my official achievements page. I link to the live source rather than duplicating badges or displaying unverified achievement artwork here.
+📊 GitHub Analytics
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=hifzabuildsai&bg_color=0b1220&color=cbd5e1&line=14b8a6&point=8b5cf6&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub contribution activity graph" />
   <br /><br />
