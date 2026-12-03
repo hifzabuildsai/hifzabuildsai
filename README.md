@@ -149,6 +149,18 @@ I contribute focused fixes and documentation to projects I do not own. The table
 ## 🛠️ Tech Stack
 
 <div align="center">
+  <h4>AI Assistants &amp; Coding Tools</h4>
+  <p>
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+    <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+    <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+    <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI ChatGPT" />
+    <img src="https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+    <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
+    <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
+    <img src="https://img.shields.io/badge/GrokBot-000000?style=for-the-badge&logo=x&logoColor=white" alt="GrokBot" />
+  </p>
+
   <h4>AI, Agents &amp; Protocols</h4>
   <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
   <img src="https://img.shields.io/badge/Model_Context_Protocol-MCP-0D9488?style=for-the-badge" alt="Model Context Protocol" />
