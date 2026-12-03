@@ -18,7 +18,10 @@
         <br /><sub>LinkedIn</sub>
       </td>
       <td align="center" width="90">
-        <a href="https://x.com/HifBuildAIAgent"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/x/default.svg" width="34" height="34" alt="X official brand logo" /></a>
+        <a href="https://x.com/HifBuildAIAgent">
+          <img src="https://cdn.simpleicons.org/x/FFFFFF#gh-dark-mode-only" width="34" height="34" alt="X logo for GitHub dark theme" />
+          <img src="https://cdn.simpleicons.org/x/000000#gh-light-mode-only" width="34" height="34" alt="X logo for GitHub light theme" />
+        </a>
         <br /><sub>X</sub>
       </td>
       <td align="center" width="90">
@@ -26,7 +29,10 @@
         <br /><sub>Email</sub>
       </td>
       <td align="center" width="90">
-        <a href="https://github.com/hifzabuildsai"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/default.svg" width="34" height="34" alt="GitHub official brand logo" /></a>
+        <a href="https://github.com/hifzabuildsai">
+          <img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/dark.svg#gh-dark-mode-only" width="34" height="34" alt="GitHub white logo for dark theme" />
+          <img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/light.svg#gh-light-mode-only" width="34" height="34" alt="GitHub dark logo for light theme" />
+        </a>
         <br /><sub>GitHub</sub>
       </td>
     </tr>
