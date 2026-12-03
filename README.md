@@ -1,97 +1,156 @@
-# Hifza Zafar
+<div align="center">
+  <img src="assets/profile-hero.png" alt="Abstract AI engineering workflow connecting agents, tools, verification and systems of record" width="100%" />
+  <a href="https://github.com/hifzabuildsai">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1100&color=2DD4BF&center=true&vCenter=true&width=760&height=65&lines=AI+Engineer;MCP+Product+Engineer;Agentic+Systems+Builder;Founder+%40+Fourgate;Open-Source+Contributor" alt="AI Engineer · MCP Product Engineer · Agentic Systems Builder · Founder at Fourgate · Open-Source Contributor" />
+  </a>  <p><strong>I build AI-native products and agent systems where intelligent reasoning meets deterministic engineering.</strong></p>
+  <p>MCP integrations · Agent reliability · Multi-agent applications · Full-stack AI products</p>
+  <p>Karachi, Pakistan · UTC+5 · Open to international remote opportunities</p>  <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/HifBuildAIAgent"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/hifzabuildsai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>📈 Impact at a Glance
+<div align="center">
+  <a href="https://github.com/search?q=author%3Ahifzabuildsai+type%3Apr+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Ahifzabuildsai%2Btype%253Apr%2Bis%253Amerged&query=%24.total_count&label=MERGED%20PRs&color=16a34a&style=for-the-badge&labelColor=0b1220" alt="Merged pull requests" /></a>
+  <a href="https://github.com/search?q=author%3Ahifzabuildsai+type%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Ahifzabuildsai%2Btype%253Apr%2Bis%253Aopen&query=%24.total_count&label=OPEN%20PRs&color=f59e0b&style=for-the-badge&labelColor=0b1220" alt="Open pull requests" /></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhifzabuildsai&query=%24.public_repos&label=PUBLIC%20REPOS&color=0d9488&style=for-the-badge&labelColor=0b1220" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhifzabuildsai&query=%24.followers&label=FOLLOWERS&color=7c3aed&style=for-the-badge&labelColor=0b1220" alt="GitHub followers" />
+</div><sub><i>Live values are fetched from GitHub's public API through Shields.io. They can be temporarily unavailable if an upstream API is rate-limited.</i></sub>
+🧭 What I Build
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 MCP Engineering</h3>
+      MCP servers and integrations, tool contracts, protocol workflows, and practical MCP application experiences.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Agentic AI Systems</h3>
+      Multi-agent application architecture, tool calling, workflow orchestration, and deterministic application state.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ Agent Reliability</h3>
+      Independent outcome verification, contract testing, read-back checks, and explicit PASS / FAIL / UNKNOWN results.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 Product Engineering</h3>
+      End-to-end AI applications with working interfaces, backend workflows, persistence, validation, and failure handling.
+    </td>
+  </tr>
+</table>🌐 Upstream Open-Source Contributions
+I contribute focused fixes and documentation to projects I do not own. The table separates merged work from proposals that are still open.
+Project	Contribution	Status
+REA	Disclose missing PDB symbol coverage	<img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" />
+REA	Add a Roman Urdu README edition	<img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" />
+MCP-Use	Distinguish network failures from invalid CLI arguments	<img src="https://img.shields.io/badge/OPEN%20PR-f59e0b?style=flat-square" alt="Open pull request" />
 
-### AI Engineer · MCP Product Engineer · Founder, Fourgate
 
-I build AI-native products and agent systems where intelligent reasoning meets deterministic engineering.
+🧪 Project Ecosystem
+MCP & Agent Reliability
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <h3><a href="https://github.com/hifzabuildsai/fourgate">Fourgate</a></h3>
+      <a href="https://pypi.org/project/fourgate/"><img src="https://img.shields.io/pypi/v/fourgate.svg?label=PyPI" alt="PyPI version" /></a>
+      <img src="https://img.shields.io/badge/status-limited%20beta-0d9488?style=flat-square" alt="Limited beta" />
+    </td>
+    <td valign="top">
+      <strong>Independent outcome verification for consequential AI-agent actions.</strong><br />
+      Checks whether contracted MCP writes actually changed the system of record. Uses deterministic PASS / FAIL / UNKNOWN verdicts; uncertainty is never treated as success.<br />
+      <a href="https://fourgate-site.vercel.app/">Website</a> · <a href="https://pypi.org/project/fourgate/">PyPI</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <h3><a href="https://github.com/hifzabuildsai/mcp-schema-contract-studio">MCP Schema Contract &amp; Silent-Failure Studio</a></h3>
+      <img src="https://img.shields.io/badge/status-working%20vertical%20slice-64748b?style=flat-square" alt="Working vertical slice" />
+    </td>
+    <td valign="top">
+      A local-first interactive studio for MCP schema snapshots and diffs, contract scenarios, silent-failure simulation, independent read-back, test history, and JSON reports. Its current tested scenarios use a bundled synthetic MCP server; MCP Apps support is not implemented.
+    </td>
+  </tr>
+</table>Agentic AI Applications
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <h3><a href="https://github.com/hifzabuildsai/Tripzy">Tripzy</a></h3>
+      <img src="https://img.shields.io/badge/status-completed%20portfolio%20project-0d9488?style=flat-square" alt="Completed portfolio project" />
+    </td>
+    <td valign="top">
+      A travel-planning workspace that turns a natural-language trip mission into research candidates and a structured itinerary. Deterministic Python owns application truth, persistence, validation, and selective replanning.<br />
+      <a href="https://tripzy-liard.vercel.app/">Live demo</a> · <a href="https://github.com/hifzabuildsai/Tripzy/blob/main/docs/portfolio-story.md">Engineering case study</a>
+    </td>
+  </tr>
+</table>Community Products
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <h3><a href="https://github.com/hifzabuildsai/eid-namaz-time-finder">EidFinder</a></h3>
+      <img src="https://img.shields.io/badge/status-live-16a34a?style=flat-square" alt="Live" />
+    </td>
+    <td valign="top">
+      A community-driven platform for finding manually verified Eid prayer timings across Karachi.<br />
+      <a href="https://eidnamaztime.live">Live platform</a>
+    </td>
+  </tr>
+</table>Mobile & Experimental Engineering
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <h3><a href="https://github.com/hifzabuildsai/wirdd-v1">Wirdd</a></h3>
+      <img src="https://img.shields.io/badge/status-Android%20tester%20beta-f59e0b?style=flat-square" alt="Android tester beta" />
+    </td>
+    <td valign="top">
+      An Android repetition-counter app exploring on-device voice processing and local-first session history. Voice recognition accuracy and physical-device acceptance remain under testing.
+    </td>
+  </tr>
+</table>🛠️ Tech Stack
+<div align="center">
+  <h4>AI, Agents &amp; Protocols</h4>
+  <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-0D9488?style=for-the-badge&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Python_MCP_SDK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python MCP SDK" />  <h4>Languages</h4>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />  <h4>Frontend &amp; Backend</h4>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />  <h4>Data &amp; Engineering</h4>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>🎓 Teaching & Community
+Teaching Assistant · GIAIC — teaching practical sessions on Python, MCP, and the OpenAI Agents SDK, including live sessions with 1,500+ students.
 
-My work focuses on MCP integrations, agent reliability, multi-agent systems, and end-to-end applications. I care about what happens after an AI agent calls a tool — whether the operation actually worked, whether state is consistent, and whether the result can be independently verified.
-
-Karachi, Pakistan · UTC+5 · Open to international remote opportunities.
-
----
-
-## What I Build
-
-| Area | Focus |
-|---|---|
-| Agentic AI | Multi-agent systems, orchestration, tool calling |
-| MCP Engineering | MCP servers, integrations, protocol reliability |
-| Agent Reliability | Independent verification, contracts, evaluation |
-| Product Engineering | Full-stack AI applications and interactive products |
-| Open Source | Upstream contributions, engineering experiments |
-
----
-
-## Featured Work
-
-### Fourgate
-**Independent outcome verification for consequential AI-agent actions.**
-
-Catches MCP tools that report success when the expected change did not happen. Uses deterministic contracts and independent system-of-record read-back to return PASS, FAIL, or UNKNOWN.
-
-[Repository](https://github.com/hifzabuildsai/fourgate) · [Website](https://fourgate-site.vercel.app/) · [PyPI](https://pypi.org/project/fourgate/)
-
-### MCP Schema Contract & Silent-Failure Studio
-A local-first interactive engineering studio for MCP schema inspection, contract testing, silent-failure simulation, and independent outcome verification.
-
-[Repository](https://github.com/hifzabuildsai/mcp-schema-contract-studio)
-
-### Tripzy
-An AI-powered travel planning application built around deterministic application state, structured research, persistent itineraries, and selective replanning.
-
-[Repository](https://github.com/hifzabuildsai/Tripzy) · [Live Demo](https://tripzy-liard.vercel.app/)
-
-### EidFinder
-A community-driven platform for finding verified Eid prayer timings across Karachi.
-
-[Repository](https://github.com/hifzabuildsai/eid-namaz-time-finder) · [Live Platform](https://eidnamaztime.live)
-
-### Wirdd
-An Android-focused application exploring offline-first voice interaction, local persistence, and reliable session handling.
-
-[Repository](https://github.com/hifzabuildsai/wirdd-v1)
-
----
-
-## Open Source Contributions
-
-I contribute to upstream projects by investigating real engineering issues, reproducing failures, implementing focused fixes, and documenting validation evidence.
-
-- **REA** — merged contributions involving PE/PDB symbol-coverage reporting and a Roman Urdu documentation edition.
-- **MCP-Use** — open contribution addressing CLI error classification and operational failure handling.
-
-I distinguish merged work from open proposals and superseded contributions.
-
----
-
-## Teaching & Community
-
-Teaching Assistant at GIAIC.
-
-I teach practical sessions covering Python, MCP, and the OpenAI Agents SDK, including live sessions with 1,500+ students.
-
-I enjoy making complex engineering concepts understandable through working implementations.
-
----
-
-## Current Technical Focus
-
-- MCP Apps and interactive MCP experiences
-- Agent evaluation and observability
-- Tool reliability and independent verification
-- Multi-agent application architecture
-- Spec-driven and deterministic workflows
-- Full-stack AI product engineering
-
----
-
-## Let's Build Something
-
-Open to:
-
-- International remote AI engineering opportunities
-- Agentic AI and MCP engineering roles
-- Open-source collaboration
-- Technical discussions around agent reliability and production AI systems
-
-[LinkedIn](https://www.linkedin.com/in/hifza-zafar/) · [X](https://x.com/HifBuildAIAgent) · [GitHub](https://github.com/hifzabuildsai)
+I like turning technical concepts into working implementations, reproducible experiments, and clear engineering explanations.
+🏅 GitHub Achievements
+<div align="center">
+  <a href="https://github.com/hifzabuildsai?tab=achievements"><img src="https://img.shields.io/badge/VIEW_OFFICIAL_GITHUB_ACHIEVEMENTS-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="View official GitHub achievements" /></a>
+  <p><sub>Open the native achievements page to see badges awarded by GitHub. This README does not display unverified achievement artwork.</sub></p>
+</div>📊 GitHub Analytics
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hifzabuildsai&bg_color=0b1220&color=cbd5e1&line=14b8a6&point=8b5cf6&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub contribution activity graph" />
+  <br /><br />
+  <img src="https://streak-stats.demolab.com?user=hifzabuildsai&theme=dark&hide_border=true&background=0b1220&ring=14b8a6&fire=f59e0b&currStreakLabel=2dd4bf" width="72%" alt="GitHub contribution streak" />
+  <br /><br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hifzabuildsai&theme=github_dark" width="96%" alt="GitHub profile summary" />
+  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hifzabuildsai&layout=compact&langs_count=8&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
+</div>⚡ Recent Activity
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->🐍 Contribution Snake
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake moving through the GitHub contribution grid" src="https://raw.githubusercontent.com/hifzabuildsai/hifzabuildsai/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>🤝 Let's Build Something
+I'm open to international remote AI engineering opportunities, MCP and agentic AI roles, upstream open-source collaboration, and technical conversations about reliable AI systems.
+<div align="center">
+  <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:hifza.she.codes@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+</div>
