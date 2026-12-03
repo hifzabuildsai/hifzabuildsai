@@ -149,29 +149,40 @@ I contribute focused fixes and documentation to projects I do not own. The table
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <h4>AI Assistants &amp; Coding Tools</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-    <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-    <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
-    <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI ChatGPT" />
-    <img src="https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-    <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
-    <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
-    <img src="https://img.shields.io/badge/GrokBot-000000?style=for-the-badge&logo=x&logoColor=white" alt="GrokBot" />
-  </p>
 
-  <h4>AI, Agents &amp; Protocols</h4>
-  <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-MCP-0D9488?style=for-the-badge" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Python_MCP_SDK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python MCP SDK" />
+### AI Assistants &amp; Coding Tools
 
-  <h4>Languages, Frameworks &amp; Tools</h4>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,sqlite,supabase,docker,git,github,vscode&theme=dark&perline=7" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, SQLite, Supabase, Docker, Git, GitHub and VS Code" />
-  </a>
-  <p><sub>Core stack logos are served as one consolidated image to avoid a row of independently failing badge requests.</sub></p>
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/claude/D97757" height="42" alt="Claude logo" /><br /><sub>Claude</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/claudecode/D97757" height="42" alt="Claude Code logo" /><br /><sub>Claude Code</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/codex/FFFFFF" height="42" alt="OpenAI Codex logo" /><br /><sub>Codex</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/openai/FFFFFF" height="42" alt="OpenAI logo" /><br /><sub>ChatGPT</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" height="42" alt="Cursor logo" /><br /><sub>Cursor</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/antigravity/4285F4" height="42" alt="Google Antigravity logo" /><br /><sub>Antigravity</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/grok/FFFFFF" height="42" alt="Grok logo" /><br /><sub>Grok</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/grok/FFFFFF" height="42" alt="Grok logo used by GrokBot" /><br /><sub>GrokBot</sub></td>
+  </tr>
+</table>
+
+### AI Agents &amp; Protocols
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/openai/FFFFFF" height="42" alt="OpenAI logo" /><br /><sub>OpenAI Agents SDK</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/0D9488" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" height="42" alt="Python logo" /><br /><sub>Python MCP SDK</sub></td>
+  </tr>
+</table>
+
+### Languages, Frameworks &amp; Tools
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,sqlite,supabase,docker,git,github,vscode&theme=dark&perline=7" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, SQLite, Supabase, Docker, Git, GitHub and VS Code logos" />
+</a>
+
 </div>
+
 ---
 
 ## 🎓 Teaching & Community
