@@ -170,8 +170,8 @@ I contribute focused fixes and documentation to projects I do not own. The table
 <table>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/openai.png" width="42" height="42" alt="OpenAI logo used for OpenAI Agents SDK" /><br /><sub>OpenAI Agents SDK</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/modelcontextprotocol.png" width="42" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-png/dark/python.png" width="42" height="42" alt="Python logo" /><br /><sub>Python MCP SDK</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/0D9488" width="42" height="42" alt="Model Context Protocol logo" /><br /><sub>Model Context Protocol</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" width="42" height="42" alt="Python logo" /><br /><sub>Python MCP SDK</sub></td>
   </tr>
 </table>
 
