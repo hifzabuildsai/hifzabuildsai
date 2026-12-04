@@ -13,7 +13,10 @@
 
   <p align="center">
     <a href="https://www.linkedin.com/in/hifza-zafar/"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/linkedin/default.svg" width="30" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-    <a href="https://x.com/HifBuildAIAgent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/x/mono.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/x/default.svg"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/x/default.svg" width="30" height="30" alt="X" /></picture></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://x.com/HifBuildAIAgent">
+      <img src="https://cdn.simpleicons.org/x/FFFFFF#gh-dark-mode-only" width="30" height="30" alt="X logo for dark theme" />
+      <img src="https://cdn.simpleicons.org/x/000000#gh-light-mode-only" width="30" height="30" alt="X logo for light theme" />
+    </a>&nbsp;&nbsp;&nbsp;
     <a href="mailto:hifza.she.codes@gmail.com"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/gmail/default.svg" width="30" height="30" alt="Email" /></a>&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/hifzabuildsai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/light.svg"><img src="https://raw.githubusercontent.com/glincker/thesvg/2edbd11e7706d7c4b0b5cc0f9fd638a1830f76e4/public/icons/github/light.svg" width="30" height="30" alt="GitHub" /></picture></a>
   </p>
