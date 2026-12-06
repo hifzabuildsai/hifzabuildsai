@@ -251,7 +251,7 @@ I like turning technical concepts into working implementations, reproducible exp
 - 🚀 Pushed commits to [hifzabuildsai/hifzabuildsai](https://github.com/hifzabuildsai/hifzabuildsai) - Dec 03
 - 🚀 Pushed commits to [hifzabuildsai/hifzabuildsai](https://github.com/hifzabuildsai/hifzabuildsai) - Dec 03
 - 🚀 Pushed commits to [hifzabuildsai/mcp-schema-contract-studio](https://github.com/hifzabuildsai/mcp-schema-contract-studio) - Dec 03
-- 🚀 Pushed commits to [hifzabuildsai/hifzabuildsai](https://github.com/hifzabuildsai/hifzabuildsai) - Dec 03
+- 🚀 Pushed commits to [hifzabuildsai/mcp-schema-contract-studio](https://github.com/hifzabuildsai/mcp-schema-contract-studio) - Dec 03
 - 🚀 Pushed commits to [hifzabuildsai/hifzabuildsai](https://github.com/hifzabuildsai/hifzabuildsai) - Dec 03
 <!--END_SECTION:activity-->
 
