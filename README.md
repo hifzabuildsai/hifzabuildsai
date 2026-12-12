@@ -247,12 +247,12 @@ I like turning technical concepts into working implementations, reproducible exp
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+- 🚀 Pushed commits to [hifzabuildsai/learn-mcp](https://github.com/hifzabuildsai/learn-mcp) - Dec 11
 - 🚀 Pushed commits to [hifzabuildsai/learn-mcp](https://github.com/hifzabuildsai/learn-mcp) - Dec 10
 - 🚀 Pushed commits to [hifzabuildsai/learn-mcp](https://github.com/hifzabuildsai/learn-mcp) - Dec 10
 - ⭐ Starred [hifzabuildsai/learn-mcp](https://github.com/hifzabuildsai/learn-mcp) - Dec 10
 - 🍴 Forked [panaversity/learn-mcp](https://github.com/panaversity/learn-mcp) - Dec 09
 - ⭐ Starred [hifzabuildsai/FDE-project](https://github.com/hifzabuildsai/FDE-project) - Dec 09
-- ⭐ Starred [hifzabuildsai/RAG](https://github.com/hifzabuildsai/RAG) - Dec 09
 <!--END_SECTION:activity-->
 
 ---
