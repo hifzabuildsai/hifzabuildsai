@@ -64,13 +64,16 @@
 
 ## 🌐 Upstream Open-Source Contributions
 
-I contribute focused fixes and documentation to projects I do not own. The table separates merged work from proposals that are still open.
+I contribute focused fixes and documentation to projects I do not own. The table distinguishes merged contributions from proposals that were closed without merging.
 
 | Project | Contribution | Status |
 |---|---|---|
 | [REA](https://github.com/morluto/rea) | [Disclose missing PDB symbol coverage](https://github.com/morluto/rea/pull/2275) | <img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" /> |
 | [REA](https://github.com/morluto/rea) | [Add a Roman Urdu README edition](https://github.com/morluto/rea/pull/6499) | <img src="https://img.shields.io/badge/MERGED-16a34a?style=flat-square" alt="Merged" /> |
-| [MCP-Use](https://github.com/mcp-use/mcp-use) | [Distinguish network failures from invalid CLI arguments](https://github.com/mcp-use/mcp-use/pull/2916) | <img src="https://img.shields.io/badge/OPEN%20PR-f59e0b?style=flat-square" alt="Open pull request" /> |
+| [MCP-Use](https://github.com/mcp-use/mcp-use) | [Distinguish network failures from invalid CLI arguments](https://github.com/mcp-use/mcp-use/pull/2916) | <img src="https://img.shields.io/badge/CLOSED%20%7C%20NOT%20MERGED-64748b?style=flat-square" alt="Closed, not merged" /> |
+
+
+For MCP-Use #2916, I addressed all five review threads and added regression coverage for CLI input-validation and operational network failures. The PR was later closed as stale; it was **not merged**.
 
 ---
 
